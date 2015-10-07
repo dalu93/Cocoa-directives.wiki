@@ -40,7 +40,7 @@ It will be splitted in multiple objects to make it more extensible
         "archive-infos":{
             "target":"release target name",
             "pre-archive-hooks": ["ruby file path", "ruby file path"],		/* are those the checks? what do you mean with Checks? */
-	    "post-archive-hooks": ["ruby file path", "ruby file path"]
+            "post-archive-hooks": ["ruby file path", "ruby file path"]
         }
     }
 
