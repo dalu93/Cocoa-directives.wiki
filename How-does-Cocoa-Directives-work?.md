@@ -18,7 +18,7 @@ It will be splitted in multiple objects to make it more extensible
     {
         "xcodefile":"file.xcodeproj/.xcworkspace",
         "version":"0.0.1",	/* If you leave it empty or you delete this voice, the script will take the version number from plist file */
-	/* Starting tag object */
+        /* Starting tag object */
         "tag-infos": {
             "repo-infos": {
                 "engine":"git",
@@ -29,12 +29,12 @@ It will be splitted in multiple objects to make it more extensible
                 }
             },
             "path":{
-	        "source":"master or complete URL to trunk",
-	        "destination":"only for svn: url to tags path",
-	        "tag-name":"Appending the version number to the end: tag-name+version"
-	    },
-	    "pre-tag-hooks":[],
-	    "post-tag-hooks":[]
+                "source":"master or complete URL to trunk",
+                "destination":"only for svn: url to tags path",
+                "tag-name":"Appending the version number to the end: tag-name+version"
+            },
+            "pre-tag-hooks":[],
+            "post-tag-hooks":[]
         },
         /* Starting archive object */
         "archive-infos":{
