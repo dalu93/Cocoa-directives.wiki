@@ -28,7 +28,7 @@ It will be splitted in multiple objects to make it more extensible
                     "password":"my-pass"
                 }
             },
-	    "path":{
+            "path":{
 	        "source":"master or complete URL to trunk",
 	        "destination":"only for svn: url to tags path",
 	        "tag-name":"Appending the version number to the end: tag-name+version"
