@@ -16,7 +16,7 @@ It will be splitted in multiple objects to make it more extensible
 
 
     {
-	"xcodefile":"file.xcodeproj/.xcworkspace",
+        "xcodefile":"file.xcodeproj/.xcworkspace",
 	"version":"0.0.1",	/* If you leave it empty or you delete this voice, the script will take the version number from plist file */
 	/* Starting tag object */
 	"tag-infos": {
@@ -48,8 +48,7 @@ It will be splitted in multiple objects to make it more extensible
 Ruby included files can read properties as JSON and project object
 You can also include non-ruby files, but you will lose the external properties
 
-TAG STRUCTURE
-
+## TAG STRUCTURE
 1. Collecting the needed elements: `tag-infos` object loading
 2. Engine check. Must validate the `path` object depending on the chosen engine
 3. Preliminary test-connection to the repository (check if the specified tag doesn't exist and if the source exists)
@@ -67,8 +66,7 @@ ARCHIVE STRUCTURE
 I have to study the xcode command line tool.
 
 
-CCD STRUCTURE
-
+## CCD STRUCTURE
 1. JSON loading.
 2. JSON validation (JSON lib checks the syntax). What does it means? It has to check, almost, the xcodefile and version property.
 	The components will check the others.
