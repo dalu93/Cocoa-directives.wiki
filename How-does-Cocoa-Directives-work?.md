@@ -21,13 +21,13 @@ It will be splitted in multiple objects to make it more extensible
 	/* Starting tag object */
         "tag-infos": {
             "repo-infos": {
-		"engine":"git",
-		"url":"url for clone or for checkout",
-		"credentials":{
-	        	"username":"dalu93",
-			"password":"my-pass"
-		}
-	    },
+                "engine":"git",
+                "url":"url for clone or for checkout",
+                "credentials":{
+                    "username":"dalu93",
+                    "password":"my-pass"
+                }
+            },
 	    "path":{
 	        "source":"master or complete URL to trunk",
 	        "destination":"only for svn: url to tags path",
