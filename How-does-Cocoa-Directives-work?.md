@@ -17,9 +17,9 @@ It will be splitted in multiple objects to make it more extensible
 
     {
         "xcodefile":"file.xcodeproj/.xcworkspace",
-	"version":"0.0.1",	/* If you leave it empty or you delete this voice, the script will take the version number from plist file */
+        "version":"0.0.1",	/* If you leave it empty or you delete this voice, the script will take the version number from plist file */
 	/* Starting tag object */
-	"tag-infos": {
+        "tag-infos": {
             "repo-infos": {
 		"engine":"git",
 		"url":"url for clone or for checkout",
@@ -36,12 +36,12 @@ It will be splitted in multiple objects to make it more extensible
 	    "pre-tag-hooks":[],
 	    "post-tag-hooks":[]
         },
-	/* Starting archive object */
-	"archive-infos":{
-	    "target":"release target name",
+        /* Starting archive object */
+        "archive-infos":{
+            "target":"release target name",
             "pre-archive-hooks": ["ruby file path", "ruby file path"],		/* are those the checks? what do you mean with Checks? */
 	    "post-archive-hooks": ["ruby file path", "ruby file path"]
-	}
+        }
     }
 
 
